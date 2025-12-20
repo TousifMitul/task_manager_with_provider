@@ -12,7 +12,7 @@ import 'add_new_task.dart';
 
 class NewTaskScreen extends StatefulWidget {
   const NewTaskScreen({super.key});
-  static String name = "neq-task-screen";
+  static String name = "new-task-screen";
 
   @override
   State<NewTaskScreen> createState() => _NewTaskScreenState();

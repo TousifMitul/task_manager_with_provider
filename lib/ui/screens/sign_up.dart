@@ -174,16 +174,16 @@ class _SignUpScreen extends State<SignUpScreen> {
                       child: Column(
                         spacing: 5,
                         children: [
-                          GestureDetector(
-                            onTap: _onTapForgetPassword,
-                            child: Text(
-                              "Forgot password ?",
-                              style: TextStyle(
-                                color: Theme.of(context).colorScheme.primary,
-                                fontWeight: FontWeight.w400,
-                              ),
-                            ),
-                          ),
+                          // GestureDetector(
+                          //   onTap: _onTapForgetPassword,
+                          //   child: Text(
+                          //     "Forgot password ?",
+                          //     style: TextStyle(
+                          //       color: Theme.of(context).colorScheme.primary,
+                          //       fontWeight: FontWeight.w400,
+                          //     ),
+                          //   ),
+                          // ),
                           RichText(
                             text: TextSpan(
                               style: TextStyle(color: Colors.black87),
@@ -192,7 +192,7 @@ class _SignUpScreen extends State<SignUpScreen> {
                                 TextSpan(
                                   recognizer: TapGestureRecognizer()
                                     ..onTap = _onTapSignIn,
-                                  text: "Sign up",
+                                  text: "Sign in",
                                   style: TextStyle(
                                     color: Theme.of(
                                       context,

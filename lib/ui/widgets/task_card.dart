@@ -275,15 +275,15 @@ class _TaskCardState extends State<TaskCard> {
 
   Color getColorByStatus(String status) {
     if (status == "New") {
-      return Colors.blueAccent.withAlpha(700);
+      return Colors.blue;
     } else if (status == "Completed") {
-      return ColorScheme.of(context).primary.withAlpha(700);
+      return Colors.green;
+    } else if (status == "Canceled") {
+      return Colors.red;
     } else if (status == "Cancelled") {
-      return Colors.redAccent.withAlpha(700);
-    } else if (status == "Cancelled") {
-      return Colors.redAccent.withAlpha(700);
+      return Colors.red;
     } else {
-      return Colors.deepOrange.withAlpha(700);
+      return Colors.yellow;
     }
   }
 }
